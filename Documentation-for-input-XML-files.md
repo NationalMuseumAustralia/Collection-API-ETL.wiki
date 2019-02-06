@@ -1,6 +1,6 @@
 The API is populated with data drawn from several XML files, exported from EMu and from Piction.
 
-There is a script `/usr/local/NMA-API-ETL/generate-schema-docs.sh` which processes these input files to generate a set of documentation from them.
+There is a script [`/usr/local/NMA-API-ETL/generate-schema-docs.sh`](https://github.com/NationalMuseumAustralia/Collection-API-ETL/blob/master/generate-schema-docs.sh) which processes these input files to generate a set of documentation from them.
 
 For each data file, the script uses the `Trang` schema processor to generate an XML Schema document that describes that file, and uses the `xsdvi` tool to generate an interactive diagram of that schema (in SVG format). 
 
